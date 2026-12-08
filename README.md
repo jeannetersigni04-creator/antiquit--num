@@ -7,9 +7,9 @@ Les textes d’aide sont écrits entre chevrons et sont destinés à être suppr
 
 Modèle de Fichier RDG README --- Général --- Version: 0.1 (2022-11-22) 
 
-Ce fichier README a été généré le [YYYY-MM-DD] par [NAME].
+Ce fichier README a été généré le 2026-12-08] par [Jeanne].
 
-Dernière mise-à-jour le : [YYYY-MM-DD].
+Dernière mise-à-jour le : [2026-12-08].
 
 # INFORMATIONS GENERALES
 
