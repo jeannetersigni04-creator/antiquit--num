@@ -1,4 +1,4 @@
-mistral large 4. 
+mistral medium 3.5
 
 skill: deep research 
 
