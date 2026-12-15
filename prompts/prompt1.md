@@ -1,6 +1,6 @@
 mistral large 4. 
 
-skipp: deep research utilisée modele
+skill: deep research 
 
 la date 15/12
 
