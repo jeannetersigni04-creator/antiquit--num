@@ -1,6 +1,6 @@
 # antiquite num
-depot crée le 7 décembre 2026 pour le projet expérimental "sophiste 2.0"
-Les textes d’aide sont écrits entre chevrons et sont destinés à être supprimés avant toute sauvegarde>
+depot crée le 7 décembre 2026 pour le projet sur le mémoire de M2
+
 
 
 
