@@ -1,3 +1,3 @@
 mistral large 4. skipp: deep research utilisée modele
 la date
-prompt
+prompt : releve les mentions des lutteurs 
