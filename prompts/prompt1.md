@@ -5,3 +5,6 @@ skill: deep research
 la date 15/12
 
 prompt : releve les mentions des lutteurs 
+
+28/12/26
+Prompt: crée moi un site internet interactif avec mon iconographie et mes documents mis dans la bibliothèque.
