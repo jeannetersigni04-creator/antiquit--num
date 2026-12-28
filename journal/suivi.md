@@ -5,6 +5,6 @@ Questionner Mistral, pour relever les noms des lutteurs dans les tableaux de sou
 
 **resultat**:
 
-##28/12/26
+## 28/12/26
 
-Demander a Mistral la création d'un site internet pour expliciter mon mémoire 
+Demander a Mistral la création d'un site internet pour expliciter mon mémoire, changement de prompt pour le rendre plus interactif
